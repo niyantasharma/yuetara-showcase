@@ -1,4 +1,5 @@
 # YUETARA
+<img width="1672" height="941" alt="yuetara-background" src="https://github.com/user-attachments/assets/197b5e96-f4f4-4965-aef2-3a027c1044ae" />
 
 ### Ancient Wisdom. Intelligent Technology.
 
